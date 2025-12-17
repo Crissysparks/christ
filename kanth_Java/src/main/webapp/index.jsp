@@ -4,7 +4,7 @@
 </head>
 <body style="text-align: center">
 <h1>Congratulations!</h1>
-<img src="me.jpg">
+<img src="my.jpg">
 
 <h2>You have successfully launched your Instance!</h2>
 
